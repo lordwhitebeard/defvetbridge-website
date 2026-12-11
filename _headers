@@ -1,0 +1,13 @@
+# Security headers for every page (Cloudflare Pages). Added 11/12/2026, fix S6 / W1.
+# Scripts come only from this site (no inline script: see theme-boot.js and site.js).
+# /cdn-cgi/ is Cloudflare's own email-protection script, served from this site, so 'self' covers it.
+# Styles allow inline because the pages use <style> blocks and style="" attributes.
+# HSTS has no includeSubDomains yet: add it once every evocatus.com.au subdomain is confirmed HTTPS-only.
+/*
+  Strict-Transport-Security: max-age=63072000
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), magnetometer=(), gyroscope=(), accelerometer=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin

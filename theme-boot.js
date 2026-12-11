@@ -1,0 +1,2 @@
+// Apply the visitor's saved theme before the page paints (moved out of the pages for the CSP, 11/12/2026).
+(function(){function ck(n){var m=document.cookie.match("(?:^|; )"+n+"=([^;]*)");return m?decodeURIComponent(m[1]):null}var d=document.documentElement,t=ck("dvb-theme");try{t=t||localStorage.getItem("dvb-theme")}catch(e){}if(t&&t!=="light")d.setAttribute("data-theme",t);if(ck("dvb-colours")==="1")d.classList.add("colours-picked")})();
