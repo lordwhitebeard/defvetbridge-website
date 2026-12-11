@@ -1,0 +1,8 @@
+# Evocatus security contact (RFC 9116).
+# Found a security problem in www.evocatus.com.au or app.evocatus.com.au? Please email us before telling anyone else.
+# Do not access, change or keep other people's data while testing. We will reply within 5 business days.
+Contact: mailto:admin@evocatus.com.au
+Expires: 2027-12-11T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://www.evocatus.com.au/.well-known/security.txt
+Policy: https://www.evocatus.com.au/security
