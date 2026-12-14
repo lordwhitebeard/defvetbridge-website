@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Collection Notice | Evocatus</title>
+<meta name="description" content="What Evocatus collects about you, why, who receives it and where. A one-page summary of our Privacy Policy.">
+<link rel="canonical" href="https://www.evocatus.com.au/collection-notice">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script src="/theme-boot.js"></script>
+<style>
+:root{
+  --paper:#f4f6f5;      /* page ground, slight green bias */
+  --sheet:#ffffff;      /* cards and the sample record */
+  --ink:#102f4c;        /* wordmark navy: headings and body text */
+  --ink-soft:#4a5d70;   /* secondary text */
+  --green:#1d432e;      /* wordmark green */
+  --gold:#b88f40;       /* wordmark gold: main buttons, the one warm accent */
+  --gold-soft:#f3e6c6;  /* highlighter on the sample record */
+  --rule:#d9e0e4;       /* hairlines */
+  --on-accent:#ffffff;  /* text on green buttons and badges */
+  --field:#b9c4cb;      /* form field borders */
+  --err:#9a2b1d;
+  --band:#102f4c;       /* the dark Support panel */
+  --band-ink:#ffffff;
+  --band-soft:#c9d5e1;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --typed:"Courier New",Courier,"Liberation Mono",monospace;  /* typed service-record entries */
+  --wrap:68rem;
+  color-scheme:light;
+}
+/* Themes: the same seven as the app (colours from app/static/style.css). Only colour tokens change. */
+:root[data-theme="defvetbridge"]{--paper:#0B1426;--sheet:#142236;--ink:#E2E8F0;--ink-soft:#94A3B8;--green:#14B8A6;--gold:#D4A94A;--gold-soft:rgba(212,169,74,.22);--rule:#223349;--on-accent:#0B1426;--field:#2E4560;--err:#f87171;--band:#0F2A3A;--band-ink:#E2E8F0;--band-soft:#A9B8CB;color-scheme:dark}
+:root[data-theme="dark"]{--paper:#13171F;--sheet:#181C25;--ink:#DFE3EB;--ink-soft:#9CA3AF;--green:#60A5FA;--gold:#D4A94A;--gold-soft:rgba(212,169,74,.22);--rule:#2A3140;--on-accent:#0B1220;--field:#3A4352;--err:#f87171;--band:#1E2633;--band-ink:#DFE3EB;--band-soft:#A7AFBC;color-scheme:dark}
+:root[data-theme="army"]{--paper:#1F2318;--sheet:#2B3020;--ink:#E8E4D8;--ink-soft:#A8A392;--green:#C9A227;--gold:#C9A227;--gold-soft:rgba(201,162,39,.2);--rule:#3D4530;--on-accent:#1F2318;--field:#4A5339;--err:#E06A5A;--band:#2B3020;--band-ink:#E8E4D8;--band-soft:#BDB8A6;color-scheme:dark}
+:root[data-theme="navy"]{--paper:#051233;--sheet:#0C1F4D;--ink:#E6ECF5;--ink-soft:#9AAAC4;--green:#D4AF37;--gold:#D4AF37;--gold-soft:rgba(212,175,55,.2);--rule:#1B2E5C;--on-accent:#051233;--field:#2A4170;--err:#f87171;--band:#0C1F4D;--band-ink:#E6ECF5;--band-soft:#AFBDD4;color-scheme:dark}
+:root[data-theme="airforce"]{--paper:#071A2E;--sheet:#0F2A47;--ink:#E4F1FB;--ink-soft:#8FB4D6;--green:#4FA8DA;--gold:#D4A94A;--gold-soft:rgba(79,168,218,.2);--rule:#1C3A5E;--on-accent:#071A2E;--field:#2A4C73;--err:#f87171;--band:#0F2A47;--band-ink:#E4F1FB;--band-soft:#A9C6E0;color-scheme:dark}
+:root[data-theme="colourblind"]{--paper:#FAFAFA;--sheet:#FFFFFF;--ink:#1A1A1A;--ink-soft:#595959;--green:#0072B2;--gold:#E69F00;--gold-soft:#FBE3B3;--rule:#C9C9C9;--on-accent:#FFFFFF;--field:#8C8C8C;--err:#D55E00;--band:#1A1A1A;--band-ink:#FFFFFF;--band-soft:#D9D9D9;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);padding-inline:max(16px,4vw)}
+a{color:var(--green)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.doc{max-width:46rem;margin:0 auto;padding:1.5rem 0 4rem}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule);margin-bottom:1.5rem}
+.top .brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--ink)}
+.top .brand img{height:60px;width:auto;display:block}
+.top .brand span{font-weight:800;font-size:1.8rem;letter-spacing:.14em;line-height:1}
+@media (max-width:640px){.top .brand img{height:46px}.top .brand span{font-size:1.35rem}}
+.top nav a{margin-left:1rem;font-weight:600;text-decoration:none}
+h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;margin:0 0 1rem;font-weight:800;letter-spacing:-.01em}
+h2{font-size:1.35rem;margin:2.2rem 0 .6rem;line-height:1.25}
+h3{font-size:1.1rem;margin:1.6rem 0 .4rem}
+p,li{max-width:44rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem;background:var(--sheet)}
+th,td{border:1px solid var(--rule);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--paper)}
+hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0}
+.wrapt{overflow-x:auto}
+footer{border-top:1px solid var(--rule);margin-top:3rem;padding-top:1rem;font-size:.9rem;color:var(--ink-soft)}
+footer a{margin-right:1rem}
+</style>
+</head>
+<body>
+<div class="doc">
+<header class="top"><a class="brand" href="/" aria-label="Evocatus home"><img src="Evocatus_emblem.svg" alt="" width="71" height="60"><span>EVOCATUS</span></a>
+<nav aria-label="Legal"><a href="/#faq">FAQ</a><a href="/security">Security</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav></header>
+<main>
+<h1>Collection Notice</h1>
+<p><strong>A one-page summary of what we collect and why.</strong> The full details are in our <a href="/privacy">Privacy Policy</a>. Last updated: 14/12/2026.</p>
+<h2>Who is collecting it</h2>
+<p>Evocatus, a business name of Graham Charles Kissell, sole trader, Brisbane, Queensland (ABN 38 805 236 305). Contact: <strong>admin@evocatus.com.au</strong>.</p>
+<h2>What we collect, and how</h2>
+<ul>
+<li><strong>From you:</strong> your name, email, date of birth, service number, address, phone, DVA file number, service history, and the medical and service records you upload or type in. Your records are health information, so we collect them only with your consent.</li>
+<li><strong>From your advocate,</strong> if you have one linked to your account and they hold your written authority.</li>
+<li><strong>From Google or Microsoft</strong> when you sign in: your verified email address and name.</li>
+<li><strong>From Stripe</strong> when you pay: that you paid, how much and what for. Never your card number.</li>
+<li><strong>Made by Evocatus:</strong> text read from your records, suggested matches to DVA's rules, claim packs, check results, and logs of what was done on your account.</li>
+</ul>
+<h2>Why we collect it</h2>
+<p>To organise your records, match them to DVA's rules (Statements of Principles), and build a claim pack that you check, sign and lodge yourself. Also to run your account, take payment, keep the service secure and fix problems. No law requires you to give us this information, but DVA's claim forms need your identity details and Evocatus cannot build a claim pack without your records.</p>
+<h2>If you do not give it</h2>
+<p>You can ask us general questions without giving your name. Without your records and identity details, Evocatus cannot read your records or build a claim pack for you.</p>
+<h2>Who receives it</h2>
+<ul>
+<li><strong>Amazon Web Services, in Australia</strong> (Sydney and Melbourne): AI reading of your pages and encrypted nightly backups. Your records are not sent overseas to be read.</li>
+<li><strong>An advocate</strong> linked to your account, and <strong>the administrator</strong> who runs Evocatus.</li>
+<li><strong>Service providers that never receive your records:</strong> Stripe (payments), Resend (emails), Google or Microsoft (sign-in), Cloudflare (our public website), Tally (our survey), Telegram (alerts to the administrator), UptimeRobot (checking Evocatus is up), and Anthropic (the AI coding assistant the administrator uses to run Evocatus). The one exception: if you ask us to email you a Stress Test report, it goes by ordinary email through Resend.</li>
+<li><strong>Authorities,</strong> only if Australian law or a court or tribunal order requires it. We never send anything to DVA: you lodge your own claim.</li>
+</ul>
+<h2>Overseas</h2>
+<p>Your records are stored and read in Australia. Some of the service providers above are overseas and may receive your name, email address, payment details or technical details: mainly the United States (Stripe, Resend, Cloudflare, UptimeRobot, Anthropic, and Google or Microsoft for sign-in), Europe (Tally) and Telegram (data centres outside Australia). See section 7 of the <a href="/privacy">Privacy Policy</a>.</p>
+<h2>Your rights</h2>
+<p>You can ask to see, correct or delete your information at any time, or make a complaint: email admin@evocatus.com.au. If you are not satisfied with our answer, you can complain to the Office of the Australian Information Commissioner (OAIC) at www.oaic.gov.au or on 1300 363 992. The <a href="/privacy">Privacy Policy</a> explains how we handle each of these.</p>
+<p><strong>Evocatus Professional:</strong> if a law or advocacy firm uses Evocatus on its own equipment for you, the firm holds your records. Ask the firm.</p>
+</main>
+<footer><a href="/">Evocatus home</a><a href="/privacy">Privacy Policy</a><a href="/collection-notice">Collection Notice</a><a href="/terms">Terms of Service</a><a href="https://www.linkedin.com/company/evocatus-au/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:admin@evocatus.com.au">admin@evocatus.com.au</a>
+<p>Evocatus is a business name of Graham Charles Kissell, sole trader, ABN 38 805 236 305, Brisbane, Queensland. It is not part of, or endorsed by, the Department of Veterans' Affairs or the Department of Defence.</p></footer>
+</div>
+</body>
+</html>
